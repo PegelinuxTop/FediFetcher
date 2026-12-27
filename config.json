@@ -2,13 +2,10 @@
   "server": "pegelinux.top",
   "max-followings": 50,
   "max-followers": 50,
-  "home-timeline-length": 500,
-  "reply-interval-in-hours": 48,
   "from-notifications": 10,
-  "max-bookmarks": 50,
-  "max-favourites": 50,
   "max-follow-requests": 10,
   "remember-users-for-hours": 216,
   "http-timeout": 10,
+  "backfill-with-context": 0,
   "on-done": "https://hc-ping.com/cb31e971-6cae-4274-b166-eea890d055db"
 }
